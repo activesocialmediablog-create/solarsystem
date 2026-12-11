@@ -3,22 +3,36 @@
 
 <head>
   <meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=d26ff255-df99-4c48-a0dc-35a9f56bb28e
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Solar System</title>
   <style>
-   /* * {
-   box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}*/
+   
     
 main, header, footer{
   max-width: 1100px;
   margin: 0 auto;
   padding: 0 2rem;
 }
+    img {
+      margin-bottom:.5rem;
+    }
  
-
+    h1 { font-size: clamp(2.5rem, 5vw, 3.5rem); }
+    h2 { font-size: clamp(2.rem, 5vw, 2.5rem); }
+    
+      p { 
+  font-size: clamp(1.125rem, 3vw, 1.5rem);
+  line-height: 1.7;
+  margin: 0 0 1.5em;
+}
+    .text-sm{
+      font-size:.80rem;
+      margin-top:.4rem;
+    }
+    
     footer {
       max-width: 1100px;
       /*width: 97%;*/
@@ -29,26 +43,86 @@ main, header, footer{
 
     a {
       text-decoration: none;
-      color: #000;
+      color: #fff;
       
     }
+    
+li {
+  list-style:none;
+}
 
     table {
       width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 1px 0 rgba(15, 23, 42, .06);
     }
 
     table,
     th,
     td {
+       
       border: 1px solid #bbb;
       border-collapse: collapse;
       padding: 8px;
       text-align: left;
+      box-shadow: 0 1px 0 rgba(15, 23, 42, .06);
     }
-
+tr:hover {background-color:#f2f2f2; }
+    
+    
+    
     section {
       margin: 2rem 0;
       /*padding: 1rem;*/
+    }
+
+    
+    
+.header {
+ background-color:#0b1020;
+  /*background-color: hsl(286, 100%, 27%);*/
+  padding: 20px;
+  
+}
+
+.table-section {
+  max-width:85%;
+  margin:0 auto;
+}
+.footer-nav {
+  background-color:#0b1020;
+  padding:.3rem;
+}
+
+/* Topnavbar */
+.topnav {
+  max-width: 62.5rem;
+  margin-inline: auto;
+  list-style-type: none;
+  display: flex;
+  gap: 10px;
+  justify-content: space-evenly;
+
+  @media (width >=50rem) {
+    gap: 20px;
+
+    li:first-child {
+      margin-inline-end: auto;
+    }
+
+
+    a {
+      font-size: 0.875rem;
+      /* 14px */
+      font-weight: 700;
+      /*text-transform: uppercase;*/
+
+
+      /* 800 px */
+      @media (width >=50rem) {
+        font-size: 1.25rem;
+        /* 20px */
+      }
     }
 
   </style>
@@ -56,9 +130,9 @@ main, header, footer{
 
 <body>
 
-  <header>
+  <header class="header">
     <nav>
-      <ul>
+      <ul class="topnav">
         <li>
           <a href="">Home</a>
         </li>
@@ -82,7 +156,7 @@ main, header, footer{
   <main>
     <h1> The Solar System</h1>
     <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Solar_System_True_Color_EN.png/1280px-Solar_System_True_Color_EN.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail" width="400"  alt="The planets and the Sun of the Solar System, in true color and size" title="The Solar System">
-    <p>The planets and the Sun of the Solar System, in true color and size.</p>
+    <br><em>The planets and the Sun of the Solar System, in true color and size.</em>
     <section>
 
       <p>
@@ -122,7 +196,7 @@ main, header, footer{
       </p>
       <hr>
     </section>
-    <section>
+    <section class="table-section">
       <h2>Orbital periods and velocities of the planets</h2>
       <table border="1">
         <thead style="background-color:#ededed;">
@@ -202,9 +276,9 @@ main, header, footer{
   </main>
 
   <footer>
-    <p> &copy; 2026 </p> <a href="https://en.wikipedia.org/wiki/Solar_System" target="_blank"> The Solar System read more &#xBB;</a>
-    <nav>
-      <ul>
+    <p class="text-sm"> &copy; 2026 </p> <a href="https://en.wikipedia.org/wiki/Solar_System" target="_blank"> The Solar System read more &#xBB;</a>
+    <nav class="footer-nav">
+      <ul class="topnav">
         <li>
           <a href="">Home</a>
         </li>
@@ -228,3 +302,4 @@ main, header, footer{
 </body>
 
 </html>
+
